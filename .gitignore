@@ -1,0 +1,27 @@
+# Database backups and exports
+*.sql
+*.bak
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Uploaded and generated documents
+received/*
+released/*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Exclude internal PDF records
+internal/*
+!internal/index.php
+query/config.php
+query/conf.php

@@ -1,0 +1,153 @@
+body {font-family: "Lato", sans-serif;}
+
+
+
+.table-wrap {
+  height: 80px;
+  overflow-y: auto;
+}
+.box-title{
+  border-radius: 5px;
+  box-shadow: 0px 0px 3px 1px gray;
+  padding: 10px 0px;
+}
+.error-msg{
+  color: #dc3545;
+  font-weight: 600;
+}
+.success-msg{
+  color: green;
+  font-weight: 600;
+}
+
+.heads {
+  /* height: 50px;
+  width: 100%; */
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: rgb(10, 2, 2);
+}
+
+.sidebar {
+  height: 100%;
+  width: 200px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: rgb(9, 8, 8);
+  overflow-x: hidden;
+  padding-top: 50px;
+}
+.sidebar2 {
+  height: 100%;
+  width: 800px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  padding-top: 50px;
+}
+
+.sidebar a {
+  padding: 6px 8px 6px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #818181;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #f1f1f1;
+}
+
+a:active {
+  color: rgb(186, 137, 4);
+}
+
+.main {
+  margin-left: 200px; /* Same as the width of the sidenav */
+  /* padding: 0px 10px; */
+  margin-top: 100px;
+}
+
+h1 {
+  margin-left: 200px; /* Same as the width of the sidenav */
+  padding: 0px 10px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  .sidebar a {font-size: 18px;}
+}
+
+.active {
+  color: #FFFAFA;
+}
+
+/* .fa-flag {
+  color: rgb(42, 148, 23);
+} */
+
+.box
+	{
+	width:1270px;
+	padding:20px;
+	background-color:#fff;
+	border:1px solid #ccc;
+	border-radius:5px;
+	/* margin-top:10px; */
+	}
+
+
+  .card {
+    /* width: calc(25% - 20px); */
+    margin-right: 20px;
+    margin-bottom: 20px;
+    /* background-color: #fff; */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  .card p {
+    margin: 0
+  }
+
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    right: 50%;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown img:hover + .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  
+ 
